@@ -1,0 +1,14 @@
+h1{
+     border:rgb(60, 56, 56) ;
+    border-style:solid;
+    border-radius: 80%;
+    font-style: bold;
+    color:crimson;
+    text-align: center;
+}
+a{
+    text-decoration: none;
+}
+body{
+    background-color: rgb(227, 228, 214);
+}

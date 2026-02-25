@@ -1,0 +1,24 @@
+body{
+    background-color:rgb(227, 228, 214);
+    text-align: justify;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+h1{
+    text-align: center;
+    border:rgb(60, 56, 56) ;
+    border-style:solid;
+    border-radius: 80%;
+    font-style: bold;
+    color:crimson;
+}
+h2{
+    text-align: center;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+label{
+    color:blueviolet;
+    text-align: justify;
+}
+input{
+    text-align: center;
+}
